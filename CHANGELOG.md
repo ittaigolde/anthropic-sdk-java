@@ -1,5 +1,18 @@
 # Changelog
 
+## 2.35.1 (2026-05-29)
+
+Full Changelog: [v2.35.0...v2.35.1](https://github.com/anthropics/anthropic-sdk-java/compare/v2.35.0...v2.35.1)
+
+### Bug Fixes
+
+* **streaming:** carry encrypted_content through beta compaction accumulator ([#1248](https://github.com/anthropics/anthropic-sdk-java/issues/1248)) ([ec42069](https://github.com/anthropics/anthropic-sdk-java/commit/ec4206959b107ecd791a74b28132f48384bf2676))
+
+
+### Chores
+
+* **internal:** update private repo name ([fc11324](https://github.com/anthropics/anthropic-sdk-java/commit/fc11324b945e5668b4a6a41923c3354bede4f8a0))
+
 ## 2.35.0 (2026-05-28)
 
 Full Changelog: [v2.34.1...v2.35.0](https://github.com/anthropics/anthropic-sdk-java/compare/v2.34.1...v2.35.0)
